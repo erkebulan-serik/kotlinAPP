@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.practice2mvvm.app-merged_res-37:/layout_activity_main.xml.flat",
+        "source": "com.example.practice2mvvm.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\yerke\\.gradle\\daemon\\8.2\\com.example.practice2mvvm.app-merged_res-37:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\yerke\\.gradle\\daemon\\8.2\\com.example.practice2mvvm.app-main-39:\\layout\\activity_main.xml"
+    }
+]

@@ -1,0 +1,16 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+id amountInput
+id calcButton
+id discountInput
+id errorText
+id historyText
+id resultText
+layout activity_main
+string app_name
+string calc
+string hint_amount
+string hint_discount
+style Theme.Practice2MVVM
