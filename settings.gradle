@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Practice2_MVVM_ViewModel"
+rootProject.name = "Practice3_Navigation"
 include(":app")

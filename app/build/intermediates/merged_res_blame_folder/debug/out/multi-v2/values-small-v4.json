@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.practice2mvvm.app-mergeDebugResources-35:/values-small-v4/values-small-v4.xml",
+            "outputFile": "com.example.practice3nav.app-mergeDebugResources-47:/values-small-v4/values-small-v4.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\yerke\\.gradle\\caches\\transforms-3\\eb192ed5ecff766909aee99a27a97290\\transformed\\material-1.12.0\\res\\values-small-v4\\values-small-v4.xml",
+                    "source": "C:\\Users\\yerke\\.gradle\\caches\\transforms-3\\763322ed7753245c25105a81abe78847\\transformed\\material-1.12.0\\res\\values-small-v4\\values-small-v4.xml",
                     "from": {
                         "startLines": "2,3,4,5",
                         "startColumns": "4,4,4,4",

@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.practice2mvvm.app-mergeDebugResources-35:/values-port/values-port.xml",
+            "outputFile": "com.example.practice3nav.app-mergeDebugResources-47:/values-port/values-port.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\yerke\\.gradle\\caches\\transforms-3\\6bebfc9097d434b6a75d9b34b2ceecd8\\transformed\\appcompat-1.7.0\\res\\values-port\\values-port.xml",
+                    "source": "C:\\Users\\yerke\\.gradle\\caches\\transforms-3\\4c1a3a93978f8888824959376ae467d5\\transformed\\appcompat-1.7.0\\res\\values-port\\values-port.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",
