@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_on_primary">#381E72</color>
+    <color name="brand_primary">#D0BCFF</color>
+    <color name="surface">#1C1B1F</color>
+    <color name="text_muted">#938F99</color>
+    <color name="text_primary">#E6E1E5</color>
+    <style name="ActionButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+    <style name="TextBody">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="TextBodyMuted">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+    <style name="TextTitle">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="Theme.Practice4Profile" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">@color/brand_on_primary</item>
+        <item name="android:statusBarColor">@color/surface</item>
+    </style>
+</resources>

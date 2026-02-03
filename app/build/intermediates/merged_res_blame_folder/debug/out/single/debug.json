@@ -1,22 +1,26 @@
 [
     {
-        "merged": "com.example.practice3nav.app-merged_res-49:/navigation_nav_graph.xml.flat",
-        "source": "com.example.practice3nav.app-main-51:/navigation/nav_graph.xml"
+        "merged": "C:\\Users\\yerke\\.gradle\\daemon\\9.0-milestone-1\\com.example.practice4profile.app-merged_res-47:\\layout_fragment_edit_profile.xml.flat",
+        "source": "C:\\Users\\yerke\\.gradle\\daemon\\9.0-milestone-1\\com.example.practice4profile.app-main-49:\\layout\\fragment_edit_profile.xml"
     },
     {
-        "merged": "com.example.practice3nav.app-merged_res-49:/layout_fragment_details.xml.flat",
-        "source": "com.example.practice3nav.app-main-51:/layout/fragment_details.xml"
+        "merged": "C:\\Users\\yerke\\.gradle\\daemon\\9.0-milestone-1\\com.example.practice4profile.app-merged_res-47:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\yerke\\.gradle\\daemon\\9.0-milestone-1\\com.example.practice4profile.app-main-49:\\navigation\\nav_graph.xml"
     },
     {
-        "merged": "com.example.practice3nav.app-merged_res-49:/layout_fragment_catalog.xml.flat",
-        "source": "com.example.practice3nav.app-main-51:/layout/fragment_catalog.xml"
+        "merged": "com.example.practice4profile.app-merged_res-47:/layout_fragment_edit_profile.xml.flat",
+        "source": "com.example.practice4profile.app-main-49:/layout/fragment_edit_profile.xml"
     },
     {
-        "merged": "com.example.practice3nav.app-merged_res-49:/layout_activity_main.xml.flat",
-        "source": "com.example.practice3nav.app-main-51:/layout/activity_main.xml"
+        "merged": "C:\\Users\\yerke\\.gradle\\daemon\\9.0-milestone-1\\com.example.practice4profile.app-merged_res-47:\\drawable_ic_avatar_placeholder.xml.flat",
+        "source": "C:\\Users\\yerke\\.gradle\\daemon\\9.0-milestone-1\\com.example.practice4profile.app-main-49:\\drawable\\ic_avatar_placeholder.xml"
     },
     {
-        "merged": "com.example.practice3nav.app-merged_res-49:/layout_item_catalog.xml.flat",
-        "source": "com.example.practice3nav.app-main-51:/layout/item_catalog.xml"
+        "merged": "C:\\Users\\yerke\\.gradle\\daemon\\9.0-milestone-1\\com.example.practice4profile.app-merged_res-47:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\yerke\\.gradle\\daemon\\9.0-milestone-1\\com.example.practice4profile.app-main-49:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\yerke\\.gradle\\daemon\\9.0-milestone-1\\com.example.practice4profile.app-merged_res-47:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\yerke\\.gradle\\daemon\\9.0-milestone-1\\com.example.practice4profile.app-main-49:\\layout\\fragment_profile.xml"
     }
 ]

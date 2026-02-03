@@ -2,24 +2,19 @@
 <navigation xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/nav_graph"
-    app:startDestination="@id/catalogFragment">
+    app:startDestination="@id/profileFragment">
 
     <fragment
-        android:id="@+id/catalogFragment"
-        android:name="com.example.practice3nav.ui.fragments.CatalogFragment"
-        android:label="Каталог">
+        android:id="@+id/profileFragment"
+        android:name="com.example.practice4profile.ProfileFragment"
+        android:label="Profile" >
         <action
-            android:id="@+id/action_catalog_to_details"
-            app:destination="@id/detailsFragment" />
+            android:id="@+id/action_profileFragment_to_editProfileFragment"
+            app:destination="@id/editProfileFragment" />
     </fragment>
 
     <fragment
-        android:id="@+id/detailsFragment"
-        android:name="com.example.practice3nav.ui.fragments.DetailsFragment"
-        android:label="Детали">
-        <argument
-            android:name="itemId"
-            app:argType="integer" />
-    </fragment>
-
+        android:id="@+id/editProfileFragment"
+        android:name="com.example.practice4profile.EditProfileFragment"
+        android:label="Edit Profile" />
 </navigation>

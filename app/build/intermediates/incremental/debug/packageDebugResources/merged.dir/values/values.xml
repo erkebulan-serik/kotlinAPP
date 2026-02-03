@@ -1,12 +1,49 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Practice3 Navigation</string>
-    <string name="catalog_title">Каталог</string>
-    <string name="details_title">Детали</string>
-    <string name="remove_fav">Убрать из избранного</string>
-    <string name="toggle_fav">В избранное</string>
-    <style name="Theme.Practice3Nav" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="android:statusBarColor">@android:color/transparent</item>
-        <item name="android:navigationBarColor">@android:color/transparent</item>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary">#6750A4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_muted">#5E5E5E</color>
+    <color name="text_primary">#1D1B20</color>
+    <dimen name="avatar_size">110dp</dimen>
+    <dimen name="button_corner_radius">16dp</dimen>
+    <dimen name="margin_extra_large">32dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_standard">16dp</dimen>
+    <dimen name="padding_screen">20dp</dimen>
+    <dimen name="text_body">16sp</dimen>
+    <dimen name="text_body_small">14sp</dimen>
+    <dimen name="text_title">22sp</dimen>
+    <string name="app_name">Practice4 Profile</string>
+    <string name="profile_avatar">Аватар пользователя</string>
+    <string name="profile_call">Позвонить</string>
+    <string name="profile_city">Город:</string>
+    <string name="profile_email_placeholder">email@example.com</string>
+    <string name="profile_logout">Выйти</string>
+    <string name="profile_message">Написать</string>
+    <string name="profile_name_placeholder">Имя Фамилия</string>
+    <string name="profile_phone">Телефон:</string>
+    <style name="ActionButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_marginTop">@dimen/margin_small</item>
+        <item name="cornerRadius">@dimen/button_corner_radius</item>
+    </style>
+    <style name="TextBody">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="TextBodyMuted">
+        <item name="android:textSize">@dimen/text_body_small</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+    <style name="TextTitle">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="Theme.Practice4Profile" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">@color/brand_on_primary</item>
+        <item name="android:statusBarColor">@color/surface</item>
     </style>
 </resources>

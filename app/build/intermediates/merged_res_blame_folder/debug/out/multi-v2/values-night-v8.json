@@ -1,10 +1,29 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.practice3nav.app-mergeDebugResources-47:/values-night-v8/values-night-v8.xml",
+            "outputFile": "C:\\Users\\yerke\\.gradle\\daemon\\9.0-milestone-1\\com.example.practice4profile.app-mergeDebugResources-45:\\values-night-v8\\values-night-v8.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\yerke\\.gradle\\caches\\transforms-3\\763322ed7753245c25105a81abe78847\\transformed\\material-1.12.0\\res\\values-night-v8\\values-night-v8.xml",
+                    "source": "C:\\myfiles\\tasks\\mobiledev\\Practice4_FullProject\\app\\src\\main\\res\\values-night\\styles.xml",
+                    "from": {
+                        "startLines": "19,9,14,3",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "585,266,424,56",
+                        "endLines": "22,12,17,7",
+                        "endColumns": "12,12,12,12",
+                        "endOffsets": "771,418,579,260"
+                    },
+                    "to": {
+                        "startLines": "7,11,15,19",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "288,479,636,796",
+                        "endLines": "10,14,18,23",
+                        "endColumns": "12,12,12,12",
+                        "endOffsets": "474,631,791,1000"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\yerke\\.gradle\\caches\\9.0-milestone-1\\transforms\\89360545d81bce280c3489b970a69fa1\\transformed\\material-1.12.0\\res\\values-night-v8\\values-night-v8.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -13,15 +32,15 @@
                         "endOffsets": "125,236,325,426,533,640,739,846,949,1076,1164,1288,1390,1492,1608,1710,1824,1952,2068,2190,2326,2446,2580,2700,2812,2938,3055,3179,3309,3431,3569,3703,3819,3939"
                     },
                     "to": {
-                        "startLines": "9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,36,37,38,39,40,41,42,43",
+                        "startLines": "31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,63,64,65,66,67,68,69,70",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "687,762,873,962,1063,1170,1277,1376,1483,1586,1713,1801,1925,2027,2129,2245,2347,2461,2589,2705,2827,2963,3083,3217,3337,3449,3664,3781,3905,4035,4157,4295,4429,4545",
+                        "startOffsets": "1637,1712,1823,1912,2013,2120,2227,2326,2433,2536,2663,2751,2875,2977,3079,3195,3297,3411,3539,3655,3777,3913,4033,4167,4287,4399,4919,5036,5160,5290,5412,5550,5684,5800",
                         "endColumns": "74,110,88,100,106,106,98,106,102,126,87,123,101,101,115,101,113,127,115,121,135,119,133,119,111,125,116,123,129,121,137,133,115,119",
-                        "endOffsets": "757,868,957,1058,1165,1272,1371,1478,1581,1708,1796,1920,2022,2124,2240,2342,2456,2584,2700,2822,2958,3078,3212,3332,3444,3570,3776,3900,4030,4152,4290,4424,4540,4660"
+                        "endOffsets": "1707,1818,1907,2008,2115,2222,2321,2428,2531,2658,2746,2870,2972,3074,3190,3292,3406,3534,3650,3772,3908,4028,4162,4282,4394,4520,5031,5155,5285,5407,5545,5679,5795,5915"
                     }
                 },
                 {
-                    "source": "C:\\Users\\yerke\\.gradle\\caches\\transforms-3\\4c1a3a93978f8888824959376ae467d5\\transformed\\appcompat-1.7.0\\res\\values-night-v8\\values-night-v8.xml",
+                    "source": "C:\\Users\\yerke\\.gradle\\caches\\9.0-milestone-1\\transforms\\ef383254d7ed336647320bff66369b36\\transformed\\appcompat-1.6.1\\res\\values-night-v8\\values-night-v8.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",
@@ -30,11 +49,131 @@
                         "endOffsets": "120,204,288,384,486,588,682,771"
                     },
                     "to": {
-                        "startLines": "2,3,4,5,6,7,8,35",
+                        "startLines": "24,25,26,27,28,29,30,62",
                         "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,125,209,293,389,491,593,3575",
+                        "startOffsets": "1005,1075,1159,1243,1339,1441,1543,4830",
                         "endColumns": "69,83,83,95,101,101,93,88",
-                        "endOffsets": "120,204,288,384,486,588,682,3659"
+                        "endOffsets": "1070,1154,1238,1334,1436,1538,1632,4914"
+                    }
+                },
+                {
+                    "source": "C:\\myfiles\\tasks\\mobiledev\\Practice4_FullProject\\app\\src\\main\\res\\values-night\\themes.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "12",
+                        "endOffsets": "355"
+                    },
+                    "to": {
+                        "startLines": "57",
+                        "startColumns": "4",
+                        "startOffsets": "4525",
+                        "endLines": "61",
+                        "endColumns": "12",
+                        "endOffsets": "4825"
+                    }
+                },
+                {
+                    "source": "C:\\myfiles\\tasks\\mobiledev\\Practice4_FullProject\\app\\src\\main\\res\\values-night\\colors.xml",
+                    "from": {
+                        "startLines": "3,2,8,6,5",
+                        "startColumns": "4,4,4,4,4",
+                        "startOffsets": "103,55,248,202,155",
+                        "endColumns": "50,47,41,44,46",
+                        "endOffsets": "149,98,285,242,197"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6",
+                        "startColumns": "4,4,4,4,4",
+                        "startOffsets": "55,106,154,196,241",
+                        "endColumns": "50,47,41,44,46",
+                        "endOffsets": "101,149,191,236,283"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "com.example.practice4profile.app-mergeDebugResources-45:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "C:\\myfiles\\tasks\\mobiledev\\Practice4_FullProject\\app\\src\\main\\res\\values-night\\styles.xml",
+                    "from": {
+                        "startLines": "-1,-1,-1,-1",
+                        "startColumns": "-1,-1,-1,-1",
+                        "startOffsets": "-1,-1,-1,-1"
+                    },
+                    "to": {
+                        "startLines": "7,11,15,19",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "288,479,636,796",
+                        "endLines": "10,14,18,23",
+                        "endColumns": "12,12,12,12",
+                        "endOffsets": "474,631,791,1000"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\yerke\\.gradle\\caches\\9.0-milestone-1\\transforms\\89360545d81bce280c3489b970a69fa1\\transformed\\material-1.12.0\\res\\values-night-v8\\values-night-v8.xml",
+                    "from": {
+                        "startLines": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1",
+                        "startColumns": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1",
+                        "startOffsets": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"
+                    },
+                    "to": {
+                        "startLines": "31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,63,64,65,66,67,68,69,70",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "1637,1712,1823,1912,2013,2120,2227,2326,2433,2536,2663,2751,2875,2977,3079,3195,3297,3411,3539,3655,3777,3913,4033,4167,4287,4399,4919,5036,5160,5290,5412,5550,5684,5800",
+                        "endColumns": "74,110,88,100,106,106,98,106,102,126,87,123,101,101,115,101,113,127,115,121,135,119,133,119,111,125,116,123,129,121,137,133,115,119",
+                        "endOffsets": "1707,1818,1907,2008,2115,2222,2321,2428,2531,2658,2746,2870,2972,3074,3190,3292,3406,3534,3650,3772,3908,4028,4162,4282,4394,4520,5031,5155,5285,5407,5545,5679,5795,5915"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\yerke\\.gradle\\caches\\9.0-milestone-1\\transforms\\ef383254d7ed336647320bff66369b36\\transformed\\appcompat-1.6.1\\res\\values-night-v8\\values-night-v8.xml",
+                    "from": {
+                        "startLines": "-1,-1,-1,-1,-1,-1,-1,-1",
+                        "startColumns": "-1,-1,-1,-1,-1,-1,-1,-1",
+                        "startOffsets": "-1,-1,-1,-1,-1,-1,-1,-1"
+                    },
+                    "to": {
+                        "startLines": "24,25,26,27,28,29,30,62",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "1005,1075,1159,1243,1339,1441,1543,4830",
+                        "endColumns": "69,83,83,95,101,101,93,88",
+                        "endOffsets": "1070,1154,1238,1334,1436,1538,1632,4914"
+                    }
+                },
+                {
+                    "source": "C:\\myfiles\\tasks\\mobiledev\\Practice4_FullProject\\app\\src\\main\\res\\values-night\\themes.xml",
+                    "from": {
+                        "startLines": "-1",
+                        "startColumns": "-1",
+                        "startOffsets": "-1"
+                    },
+                    "to": {
+                        "startLines": "57",
+                        "startColumns": "4",
+                        "startOffsets": "4525",
+                        "endLines": "61",
+                        "endColumns": "12",
+                        "endOffsets": "4825"
+                    }
+                },
+                {
+                    "source": "C:\\myfiles\\tasks\\mobiledev\\Practice4_FullProject\\app\\src\\main\\res\\values-night\\colors.xml",
+                    "from": {
+                        "startLines": "-1,-1,-1,6,-1",
+                        "startColumns": "-1,-1,-1,4,-1",
+                        "startOffsets": "-1,-1,-1,202,-1",
+                        "endColumns": "-1,-1,-1,44,-1",
+                        "endOffsets": "-1,-1,-1,242,-1"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6",
+                        "startColumns": "4,4,4,4,4",
+                        "startOffsets": "55,106,154,196,241",
+                        "endColumns": "50,47,41,44,46",
+                        "endOffsets": "101,149,191,236,283"
                     }
                 }
             ]

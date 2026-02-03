@@ -1,10 +1,20 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.practice3nav.app-mergeDebugResources-47:/values-sw600dp-v13/values-sw600dp-v13.xml",
+            "outputFile": "C:\\Users\\yerke\\.gradle\\daemon\\9.0-milestone-1\\com.example.practice4profile.app-mergeDebugResources-45:\\values-sw600dp-v13\\values-sw600dp-v13.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\yerke\\.gradle\\caches\\transforms-3\\763322ed7753245c25105a81abe78847\\transformed\\material-1.12.0\\res\\values-sw600dp-v13\\values-sw600dp-v13.xml",
+                    "source": "C:\\Users\\yerke\\.gradle\\caches\\9.0-milestone-1\\transforms\\ef383254d7ed336647320bff66369b36\\transformed\\appcompat-1.6.1\\res\\values-sw600dp-v13\\values-sw600dp-v13.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,124,193,263,337,413,472,543",
+                        "endColumns": "68,68,69,73,75,58,70,67",
+                        "endOffsets": "119,188,258,332,408,467,538,606"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\yerke\\.gradle\\caches\\9.0-milestone-1\\transforms\\89360545d81bce280c3489b970a69fa1\\transformed\\material-1.12.0\\res\\values-sw600dp-v13\\values-sw600dp-v13.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,10,11,12,13,14",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",
@@ -21,15 +31,58 @@
                         "endColumns": "59,69,70,71,57,57,10,63,55,58,62,10",
                         "endOffsets": "666,736,807,879,937,995,1104,1168,1224,1283,1346,1518"
                     }
-                },
+                }
+            ]
+        },
+        {
+            "outputFile": "com.example.practice4profile.app-mergeDebugResources-45:/values-sw600dp-v13/values-sw600dp-v13.xml",
+            "map": [
                 {
-                    "source": "C:\\Users\\yerke\\.gradle\\caches\\transforms-3\\4c1a3a93978f8888824959376ae467d5\\transformed\\appcompat-1.7.0\\res\\values-sw600dp-v13\\values-sw600dp-v13.xml",
+                    "source": "C:\\Users\\yerke\\.gradle\\caches\\9.0-milestone-1\\transforms\\ef383254d7ed336647320bff66369b36\\transformed\\appcompat-1.6.1\\res\\values-sw600dp-v13\\values-sw600dp-v13.xml",
                     "from": {
+                        "startLines": "-1,-1,-1,-1,-1,-1,-1,-1",
+                        "startColumns": "-1,-1,-1,-1,-1,-1,-1,-1",
+                        "startOffsets": "-1,-1,-1,-1,-1,-1,-1,-1"
+                    },
+                    "to": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",
                         "startOffsets": "55,124,193,263,337,413,472,543",
                         "endColumns": "68,68,69,73,75,58,70,67",
                         "endOffsets": "119,188,258,332,408,467,538,606"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\yerke\\.gradle\\caches\\9.0-milestone-1\\transforms\\89360545d81bce280c3489b970a69fa1\\transformed\\material-1.12.0\\res\\values-sw600dp-v13\\values-sw600dp-v13.xml",
+                    "from": {
+                        "startLines": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1",
+                        "startColumns": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1",
+                        "startOffsets": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"
+                    },
+                    "to": {
+                        "startLines": "12,13,14,15,16,17,18,20,24,25,30,31",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "707,767,837,908,980,1038,1096,1205,1410,1466,1701,1764",
+                        "endLines": "12,13,14,15,16,17,19,20,24,25,30,34",
+                        "endColumns": "59,69,70,71,57,57,10,63,55,58,62,10",
+                        "endOffsets": "762,832,903,975,1033,1091,1200,1264,1461,1520,1759,1931"
+                    }
+                },
+                {
+                    "source": "C:\\myfiles\\tasks\\mobiledev\\Practice4_FullProject\\app\\src\\main\\res\\values-sw600dp\\dimens.xml",
+                    "from": {
+                        "startLines": "12,13,6,5,4,3,9,10,8",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "433,478,245,200,152,105,341,383,298",
+                        "endColumns": "43,51,49,43,46,45,40,46,41",
+                        "endOffsets": "472,525,290,239,194,146,377,425,335"
+                    },
+                    "to": {
+                        "startLines": "10,11,21,22,23,26,27,28,29",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "611,655,1269,1319,1363,1525,1571,1612,1659",
+                        "endColumns": "43,51,49,43,46,45,40,46,41",
+                        "endOffsets": "650,702,1314,1358,1405,1566,1607,1654,1696"
                     }
                 }
             ]

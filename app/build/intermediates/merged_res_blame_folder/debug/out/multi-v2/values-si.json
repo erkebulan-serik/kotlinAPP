@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.practice3nav.app-mergeDebugResources-47:/values-si/values-si.xml",
+            "outputFile": "com.example.practice4profile.app-mergeDebugResources-45:/values-si/values-si.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\yerke\\.gradle\\caches\\transforms-3\\763322ed7753245c25105a81abe78847\\transformed\\material-1.12.0\\res\\values-si\\values-si.xml",
+                    "source": "C:\\Users\\yerke\\.gradle\\caches\\9.0-milestone-1\\transforms\\89360545d81bce280c3489b970a69fa1\\transformed\\material-1.12.0\\res\\values-si\\values-si.xml",
                     "from": {
                         "startLines": "2,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -23,7 +23,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\yerke\\.gradle\\caches\\transforms-3\\b8bca3d1494033cb54058b4a13a60deb\\transformed\\navigation-ui-2.8.4\\res\\values-si\\values-si.xml",
+                    "source": "C:\\Users\\yerke\\.gradle\\caches\\9.0-milestone-1\\transforms\\01567324c78e43ec4d72232e3fbb118b\\transformed\\navigation-ui-2.7.7\\res\\values-si\\values-si.xml",
                     "from": {
                         "startLines": "2,3",
                         "startColumns": "4,4",
@@ -40,7 +40,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\yerke\\.gradle\\caches\\transforms-3\\4c1a3a93978f8888824959376ae467d5\\transformed\\appcompat-1.7.0\\res\\values-si\\values-si.xml",
+                    "source": "C:\\Users\\yerke\\.gradle\\caches\\9.0-milestone-1\\transforms\\ef383254d7ed336647320bff66369b36\\transformed\\appcompat-1.6.1\\res\\values-si\\values-si.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -57,7 +57,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\yerke\\.gradle\\caches\\transforms-3\\8d67a3899390b722993abdad0c2f40ce\\transformed\\core-1.13.1\\res\\values-si\\values-si.xml",
+                    "source": "C:\\Users\\yerke\\.gradle\\caches\\9.0-milestone-1\\transforms\\1c578fbdf633655c3adc42b0847e72dd\\transformed\\core-1.13.0\\res\\values-si\\values-si.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",

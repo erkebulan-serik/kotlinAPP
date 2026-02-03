@@ -1,22 +1,13 @@
-#Tue Jan 27 10:21:34 QYZT 2026
-base.0=C\:\\myfiles\\tasks\\mobiledev\\Practice3_Navigation_SafeArgs_Kotlin\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
-base.1=C\:\\myfiles\\tasks\\mobiledev\\Practice3_Navigation_SafeArgs_Kotlin\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
-base.2=C\:\\myfiles\\tasks\\mobiledev\\Practice3_Navigation_SafeArgs_Kotlin\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\13\\classes.dex
-base.3=C\:\\myfiles\\tasks\\mobiledev\\Practice3_Navigation_SafeArgs_Kotlin\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\5\\classes.dex
-base.4=C\:\\myfiles\\tasks\\mobiledev\\Practice3_Navigation_SafeArgs_Kotlin\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\6\\classes.dex
-base.5=C\:\\myfiles\\tasks\\mobiledev\\Practice3_Navigation_SafeArgs_Kotlin\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\9\\classes.dex
-base.6=C\:\\myfiles\\tasks\\mobiledev\\Practice3_Navigation_SafeArgs_Kotlin\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes2.dex
+#Tue Feb 03 11:11:10 QYZT 2026
+base.0=C\:\\myfiles\\tasks\\mobiledev\\Practice4_FullProject\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
+base.1=C\:\\myfiles\\tasks\\mobiledev\\Practice4_FullProject\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+base.2=C\:\\myfiles\\tasks\\mobiledev\\Practice4_FullProject\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\1\\classes.dex
+base.3=C\:\\myfiles\\tasks\\mobiledev\\Practice4_FullProject\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\2\\classes.dex
 path.0=classes.dex
 path.1=0/classes.dex
-path.2=13/classes.dex
-path.3=5/classes.dex
-path.4=6/classes.dex
-path.5=9/classes.dex
-path.6=classes2.dex
+path.2=1/classes.dex
+path.3=2/classes.dex
 renamed.0=classes.dex
 renamed.1=classes2.dex
 renamed.2=classes3.dex
 renamed.3=classes4.dex
-renamed.4=classes5.dex
-renamed.5=classes6.dex
-renamed.6=classes7.dex

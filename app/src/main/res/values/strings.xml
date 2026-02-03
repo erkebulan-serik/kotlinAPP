@@ -1,7 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Practice3 Navigation</string>
-    <string name="catalog_title">Каталог</string>
-    <string name="details_title">Детали</string>
-    <string name="toggle_fav">В избранное</string>
-    <string name="remove_fav">Убрать из избранного</string>
+    <string name="app_name">Practice4 Profile</string>
+    <string name="profile_avatar">Аватар пользователя</string>
+    <string name="profile_name_placeholder">Имя Фамилия</string>
+    <string name="profile_email_placeholder">email@example.com</string>
+    <string name="profile_phone">Телефон:</string>
+    <string name="profile_city">Город:</string>
+    <string name="profile_call">Позвонить</string>
+    <string name="profile_message">Написать</string>
+    <string name="profile_logout">Выйти</string>
 </resources>
